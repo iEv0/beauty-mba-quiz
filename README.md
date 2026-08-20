@@ -1,0 +1,1 @@
+# beauty-mba-quiz
